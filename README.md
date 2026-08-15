@@ -25,8 +25,6 @@ Instead of another portfolio filled with cards and sections, **The Suhani Times*
 <img src="./public/preview.gif" alt="The Suhani Times Preview" width="100%">
 </p>
 
-> **Tip:** Replace `preview.png` with a full-page screenshot or, even better, a short GIF of the portfolio in action.
-
 ---
 
 # 🗞️ About
