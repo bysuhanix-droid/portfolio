@@ -308,9 +308,9 @@ export const CLASSIFIEDS = [
 ];
 
 export const CONTACTS = [
-  { icon: "✉️", label: "Wire (Email)", value: "msuhani0905@gmail.com", href: "mailto:msuhani0905@gmail.com" },
-  { icon: "💼", label: "Professional Wire", value: "linkedin.com/in/suhani", href: "https://linkedin.com/in/suhani" },
-  { icon: "💻", label: "Code Bureau", value: "github.com/suhani", href: "https://github.com/suhani" },
+  { icon: "✉️", label: "Wire (Email)", value: "by.suhani.x@gmail.com", href: "mailto:by.suhani.x@gmail.com" },
+  { icon: "💼", label: "Professional Wire", value: "linkedin.com/in/bysuhanix", href: "https://linkedin.com/in/bysuhanix" },
+  { icon: "💻", label: "Code Bureau", value: "github.com/bysuhanix-droid", href: "https://github.com/bysuhanix-droid" },
   { icon: "📍", label: "Bureau Address", value: "Chandigarh, India", href: null },
 ];
 
